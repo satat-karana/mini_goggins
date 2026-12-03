@@ -67,7 +67,7 @@ Of how the code may function and include (just throwing thoughts of the very, ve
  
 > While I am well aware of the many, many issues and oversights present with the current plan presented, I'm still a firm believer in create and design first, worry later. I find that worrying about sizing and the logistics eliminates out-of-the-box ideas, as creativity is forced down to a scope of only known possibilities, and already trekked lands.
 
-**` Time spent: 1hr `**
+**` Time spent: 1hr, 30 minutes `**
 
 Parts I think I'll need on top of the kit (not finalized):
 
