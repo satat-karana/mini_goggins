@@ -9,6 +9,7 @@ created at: "12/2/2026"
 
 * (dates are in mm/dd/yyyy)
 * The guide I used was: https://fabricate.hackclub.com/docs/blare/getting-started
+* I am extremely aware that my journal may, in fact, be a bit too comprehensive, and so in the README, I've added a much more summarized log of what I did each day.
 
 ## 12/2/2026
 Tony Stark Larping Time :)
@@ -76,3 +77,53 @@ Parts I think I'll need on top of the kit (not finalized):
 | Speaker | To play real audio, rather than just buzzing |
 |mini SD card | To store the audio files |
 Large 1:1 button| For the nose pad button |
+
+## 12/3/26
+More features
+
+I finally sat down and looked at the materials list to see what I was working with. While most of the pages led to straight gibberish, with the help of the in-built search version of Gemini, i was able to get a sense of what I'm dealing with.
+
+There is a:
+* Seeed XIAO ESP32C3, which is like a mini computer, able to connect to Wi-Fi and has some Bluetooth capabilities - this inspired more features.
+   - Two wider primary buttons on the top side of the alarm clock, rather than three
+   - No real clock/timing functions, as I may be able to simply pull the actual time off of the internet
+
+During my research, I found out that the PCB can output (?) up to 3.3 volts, and has 11 I/O pins (4 analog). Additionally, it can charge through through USB-C, which I completely missed in the first few designs and hence added a charging port into the design.
+The biggest thing I added to the design was 2 LED strips, one on the left side and one on the right, as adding them to the top or wrapping them around may complicate things with the buttons located there, as well as draw more energy and potentially risk harming the other components.
+
+Now these lights would serve as my mini sunrise, because who doesn't love walking up with the sun? And as a nightlamp.
+
+The new design, besides from adding a charging port, and removing one of the three primary buttons features the following:
+* The primary buttons are now rounded
+* An actually (somewhat) accurate size estimate of the display
+* Rounded edges on the casing, to prevent accidental stabbings in the middle of the night
+* Although not as important, the nose pad is now a chest pad/button, to help with proper form maintenance, and is hence brought out/extended slightly further (also affected/influenced the light buttons design)
+* The light button, matching the primary buttons will also be rounded, as well as rest flat with the case, as to prevent the pushups from also hitting the light button.
+
+ The light button will work as such:
+ * Have multiple phases, with the press of the button toggling/moving between the different states:
+    - Off -> 25% -> 50% -> 75% -> 100% -> loop back around to off
+   
+<img width="500" alt="Design number 3 of  the mini goggins alarm clock project" src="https://github.com/user-attachments/assets/52ac0fd6-59b1-4048-874d-b3af18dd5386" />
+<img width="500" alt="Design number 4 of the mini goggins alarm clock project" src="https://github.com/user-attachments/assets/99a4a6a8-29e5-4a72-81ce-c5252f5c2e95" />
+
+For the grates in the side, I sketeched out a triangle version and a honeycomb one, I liked the honeycomb version, but I'll still be experimenting with more intricate designs in CAD later.
+
+Parts I think I'll need on top of the kit (not finalized):
+
+| Part | Use |
+|---|---|
+| Speaker | To play real audio, rather than just buzzing |
+| mini SD card | To store the audio files |
+| Large 1:1 button| For the nose pad button |
+| LED strips | For the lighting |
+| Filament that allows light to diffuse through | To increase the brightness of the lamp without sacrificing extra voltage |
+| USB-C Chord | To charge/power the alarm clock |
+
+**` Time spent: 1hr, 30 minutes `**
+
+**` Total time spent: 3 hr, 0 minutes `**
+
+
+
+
